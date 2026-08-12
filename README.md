@@ -39,7 +39,7 @@ All settings via environment variables (see `.env.example`):
 | `OCR_GPU` | `false` | Enable GPU for EasyOCR |
 | `PDF_DPI` | `250` | PDF render resolution |
 
-## Supported File Types
+
 
 - `.jpg` / `.jpeg`
 - `.png`

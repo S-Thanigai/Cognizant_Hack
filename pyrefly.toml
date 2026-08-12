@@ -1,0 +1,4 @@
+python-interpreter-path = ".venv/Scripts/python.exe"
+python-version = "3.11"
+python-platform = "win32"
+search-path = ["backend"]

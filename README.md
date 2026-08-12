@@ -44,3 +44,4 @@ All settings via environment variables (see `.env.example`):
 - `.jpg` / `.jpeg`
 - `.png`
 - `.pdf` (multi-page)
+- `.pdf` (multi-page) #new change
